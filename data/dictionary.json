@@ -1,6 +1,6 @@
 {
     "main-header": {
-        "es": "<span>Portafolio</span>",
+        "es": "<span>Portafolio <i style=\"font-size:30px\">(ponele)</i></span>",
         "en": "<span>Resume</span>&amp; Portfolio"
     },
     "intro": {
@@ -92,16 +92,12 @@
         "en": "Awards"
     },
     "about-p1" : {
-        "es": "Hola! Soy Matías",
-        "en": "Hi! I am Matías"
+        "es": "Hola! Te cuento un poco:",
+        "en": "Hi there! Let me tell you a bit:"
     },
     "about-p2" : {
-        "es": "Soy Ingeniero Electrónico y Doctor en Ingeniería.",
-        "en": "I am a Ph.D. Electronic Engineer."
-    },
-    "about-p3" : {
-        "es": "Me dedico a la resolución de problemas mediante la traducción de necesidades de distintos dominios en requerimientos técnicos de informática y tecnologías digitales. Me especializo en identificar y formalizar desafíos provenientes de ámbitos productivos, científicos o industriales, transformándolos en proyectos concretos de investigación operativa, análisis de datos y desarrollo de software.<br>Me desenvuelvo en lenguajes como C++ para la resolución de problemas de optimización y motores de simulación de alto rendimiento, Python para el análisis de datos, modelado y desarrollo de APIs, y React.js/Node.js para el desarrollo de interfaces gráficas web o nativas.<br>Me destaco por tener una capacidad de articulación entre disciplinas, enfoque sistémico y una rápida adaptación a nuevos contextos tecnológicos.",
-        "en": "I work on problem-solving by translating needs from different domains into technical requirements in computing and digital technologies. I specialize in identifying and formalizing challenges arising from productive, scientific, or industrial environments, transforming them into concrete projects in operations research, data analysis, and software development.<br>I am proficient in languages such as C++ for solving optimization problems and building high-performance simulation engines, Python for data analysis, modeling, and API development, and React.js/Node.js for developing web or native graphical interfaces.<br>I stand out for my ability to bridge disciplines, a systemic approach, and rapid adaptation to new technological contexts."
+        "es": "Mi trabajo consiste en transformar problemas reales en modelos matemáticos, algoritmos, simulaciones, software y, cuando todo falla, recurrir a un LLM para que me lo resuelva.<br>Me interesa especialmente ese punto extraño entre una necesidad de un dominio que no conozco, un problema que todavía no está formalizado y la posibilidad de construir algo que lo solucione dedicando una cantidad desproporcionada de tiempo para averiguar por qué no funciona.<br>No tengo una especialización particularmente fácil de explicar. Probablemente sea porque llevo demasiado tiempo intentando resolver problemas en lugar de decidir cuál debería ser mi profesión.",
+        "en": "My work consists of turning real-world problems into mathematical models, algorithms, simulations, software, and, when everything else fails, asking an LLM to solve it for me.<br>I’m particularly interested in that strange point between a need from a domain I don’t know, a problem that hasn’t been formalized yet, and the possibility of building something to solve it while spending a disproportionate amount of time figuring out why it doesn’t work.<br>I don’t have a specialization that is particularly easy to explain. Probably because I’ve spent too much time trying to solve problems instead of deciding what my profession should be."
     },
     "about-p4" : {
         "es": " ",
@@ -112,16 +108,16 @@
         "en": "Scientific computing"
     },
     "skills-1-detail" : {
-        "es": "Flujo completo de procesamiento de datos. Investigación operativa.",
-        "en": "Full-stack data processing. Operational research."
+        "es": "Pipelines de procesamiento de datos. Notebooks, tableros, heurísticas y todo eso.",
+        "en": "Data processing pipelines. Notebooks, dashboards, heuristics and all that."
     },
     "skills-2-title" : {
         "es": "Software",
         "en": "Software"
     },
     "skills-2-detail" : {
-        "es": "Diseño e implementación de aplicaciones. Desarrollo de firmware para sistemas embebidos.",
-        "en": "Applications design and implementation. Firmware development for embedded systems."
+        "es": "Desarrollo web fullstack, móvil, firmware y para todo lo que tenga un procesador.",
+        "en": "Fullstack web, mobile, firmware and software development for anything with a processor."
     },
     "skills-3-title" : {
         "es": "Hardware",
@@ -136,8 +132,8 @@
         "en": "Coaching"
     },
     "skills-4-detail" : {
-        "es": "Formación de grado y posgrado. Instructor Udemy con más de 3000 alumnos.",
-        "en": "Undergraduate and graduate education. Udemy instructor with 3000+ students."
+        "es": "Formación de rrhh de grado, posgrado y para cualquier ser humano.",
+        "en": "Training of undergrad, grad and any human being."
     },
     "edu-1-title" : {
         "es": "Doctorado en Ingeniería",
@@ -168,6 +164,10 @@
         "en": "Natural Sciences High School and Agriculture Production B.S."
     },
     "edu-3-detail" : {
+        "es": "Sé más de agricultura por haber crecido en el campo que por haber ido a esta escuela. De todas formas, agrego este ítem como logro.",
+        "en": "I know more about agriculture from growing up in the countryside than from attending this school. Nevertheless, I include this item as an achievement."
+    },
+    "edu-3-extra" : {
         "es": "Promedio: 7.79/10",
         "en": "GPA: 7.79/10"
     },
@@ -243,13 +243,17 @@
         "es": "Un conjunto de bibliotecas y herramientas en JavaScript y C++ para crear y probar experimentos con algoritmos genéticos para problemas de optimización combinatoria.",
         "en": "A set of javascript and C++ libraries and tools to create and test Genetic Algorithms experiments for combinatorial optimization problems."
     },
+    "blog-quandra": {
+        "es": "Mediante crowdsensing, Quandra convierte el recorrido diario de vehículos en un mapa de calidad vial permanente y objetivo. Visualizá en tiempo real qué tramo se deterioró, cuándo empezó y cuánto mejoró después de la obra — sin esperar el próximo reclamo.",
+        "en": "Through crowdsensing, Quandra turns the daily route of vehicles into a permanent and objective road quality map. Visualize in real time which section deteriorated, when it started, and how much it improved after the work — without waiting for the next complaint."
+    },
     "blog-presipedia" : {
         "es": "A partir de su base de datos, Presipedia compila la estadística presidencial para generar visualizaciones interactivas y preguntas y respuestas para que puedas evaluar no sólo tu conocimiento, sino también tu compatibilidad con el modelo de presidente argentino.",
         "en": "Using its database, Presipedia compiles presidential statistics to generate interactive visualizations and questions and answers so you can assess not only your knowledge, but also your compatibility with the Argentine presidential model."
     },
     "blog-agrario" : {
-        "es": "Agrar.io es una aplicación multiplataforma orientada a la gestión de tareas agropecuarias de cualquier rubro. Con Agrar.io es posible realizar cálculos de todo tipo gracias a su librería de extensiones y bases de datos, permite generar órdenes de labor, presupuestos y reportes para el seguimiento de actividades.",
-        "en": "Agrar.io is a cross-platform application designed for managing agricultural tasks of any kind. With Agrar.io, you can perform all kinds of calculations thanks to its library of extensions and databases. It allows you to generate work orders, budgets, and reports for tracking activities."
+        "es": "Agrar.io es una aplicación orientada a la gestión de tareas agropecuarias. Con Agrar.io es posible realizar cálculos de todo tipo gracias a su librería de extensiones y bases de datos, permite generar órdenes de labor, presupuestos y reportes para el seguimiento de actividades.",
+        "en": "Agrar.io is an application designed for managing agricultural tasks. With Agrar.io, you can perform all kinds of calculations thanks to its library of extensions and databases. It allows you to generate work orders, budgets, and reports for tracking activities."
     },
     "blog-autotest" : {
         "es": "Una aplicación móvil que guía al usuario por una lista de menús configurables y un panel de administrador que permite definir y crear arboles de decisión formados por menús de contenido editable. Desarrollado en el contexto de la expansión de la pandemia de COVID-19.",
